@@ -17,7 +17,6 @@ A personal Doughnut Economics tracker for iPhone and iPad. Each week it shows wh
 * [About](#about)
 * [Features](#features)
 * [How scoring works](#how-scoring-works)
-* [Premium](#premium)
 * [Privacy](#privacy)
 * [In this repository](#in-this-repository)
 * [Acknowledgements](#acknowledgements)
